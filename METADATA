@@ -12,11 +12,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/google/jimfs"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/google/jimfs.git"
+    version: "3bc54fae2feb218dcf5427d2626720fc09ef38d1"
+    closest_version: "v1.2"
   }
-  version: "v1.2"
   last_upgrade_date { year: 2022 month: 11 day: 2 }
   license_type: NOTICE
 }
